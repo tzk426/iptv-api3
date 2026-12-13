@@ -1,0 +1,125 @@
+webview,#genre#
+CCTV-1 综合,webview://https://tv.cctv.com/live/cctv1/
+CCTV-2 财经,webview://https://tv.cctv.com/live/cctv2/
+CCTV-3 综艺,webview://https://tv.cctv.com/live/cctv3/
+CCTV-4 中文国际,webview://https://tv.cctv.com/live/cctv4/
+CCTV-5 体育,webview://https://tv.cctv.com/live/cctv5/
+CCTV-5+ 体育赛事,webview://https://tv.cctv.com/live/cctv5plus/
+CCTV-6 电影,webview://https://tv.cctv.com/live/cctv6/
+CCTV-7 国防军事,webview://https://tv.cctv.com/live/cctv7/
+CCTV-8 电视剧,webview://https://tv.cctv.com/live/cctv8/
+CCTV-9 纪录,webview://https://tv.cctv.com/live/cctvjilu/
+CCTV-10 科教,webview://https://tv.cctv.com/live/cctv10/
+CCTV-11 戏曲,webview://https://tv.cctv.com/live/cctv11/
+CCTV-12 社会与法,webview://https://tv.cctv.com/live/cctv12/
+CCTV-13 新闻,webview://https://tv.cctv.com/live/cctv13/
+CCTV-14 少儿,webview://https://tv.cctv.com/live/cctvchild/
+CCTV-15 音乐,webview://https://tv.cctv.com/live/cctv15/
+CCTV-16 奥林匹克,webview://https://tv.cctv.com/live/cctv16/
+CCTV-17 农业农村,webview://https://tv.cctv.com/live/cctv17/
+CCTV-4 欧洲,webview://https://tv.cctv.com/live/cctveurope/
+CCTV-4 美洲,webview://https://tv.cctv.com/live/cctvamerica/
+
+sop,#genre#
+鳳凰中文臺,sop://br4.gmtv.net:80/20108
+鳳凰衛視臺,sop://br4.gmtv.net:80/20107
+鳳凰資訊臺,sop://br4.gmtv.net:80/20109
+鳳凰香港,sop://br4.gmtv.net:80/20107
+黃金翡翠臺,sop://br4.gmtv.net:80/40009
+TVBS新聞,sop://br4.gmtv.net:80/23103
+TVB無線新聞臺 1,sop://br4.gmtv.net:80/23110
+中天新聞臺,sop://br4.gmtv.net:80/23369
+中視新聞,sop://br4.gmtv.net:80/20368
+台視新聞HD,sop://br4.gmtv.net:80/20345
+國興衛視 1,sop://br4.gmtv.net:80/20147
+壹電視新聞 1,sop://br4.gmtv.net:80/20363
+寰宇新聞臺 1,sop://br4.gmtv.net:80/20310
+年代新聞臺 1,sop://br4.gmtv.net:80/23337
+新加坡亞洲新聞 1,sop://br4.gmtv.net:80/20234
+東森新聞,sop://br4.gmtv.net:80/23289
+東森財經,sop://br4.gmtv.net:80/23286
+民視新聞,sop://br4.gmtv.net:80/23336
+視納華仁紀實頻道,sop://br4.gmtv.net:80/20076
+達文西,sop://br4.gmtv.net:80/20094
+鏡新聞,sop://br4.gmtv.net:80/20616
+非凡新聞,sop://br4.gmtv.net:80/23295
+vsp,#genre#
+央视频道,#genre#
+CCTV1,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQACCgUQU1oIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV1,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAQTWVpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV2,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQACCgUVU1oIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV2,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAUYWFpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV3,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAQVX1pQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV4,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQACCwEVUloIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV4,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAIVWVpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV5,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADAAAVU1oIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV5+,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQACCwAZX1oIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV5,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAIVX1pQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV5+,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAURXVpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV6,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADAgAZXlpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV7,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQACCgUSW1oIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV7,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAQQUlpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV8,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADAAAVXloIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV8,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAQQWlpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV9,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQACCgUVWVoIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV9,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAQVXVpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV10,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQACCgUTXFoIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV10,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAQSU1pQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV11,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADAAIVUloIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV11,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAQQXVpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV12,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQACCgUQWVoIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV12,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAQRWFpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV13,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADAwcYWFoIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV13,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAcXUlpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV14,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQACCgUSXloIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV14,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAUQXFpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV15,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADAAMRX1oIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV15,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAcXXlpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV16,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADAAERXloIWRoeVlVKGExYAAFJFR1GDUZFEwMZSlAAH1FbQQMcWkQIWENeBgEcBxRRRAlHQw$【vsp】测试
+CCTV16,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAcZWlpQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV17,vsp://AwFNBklfHVhFWlUIW00AXRNWXhxMS0UWUR8dEV9fUF9NDltaGR5fYnxmYA5TTQFOS0gKCB0EE19aCkRBQQADBAQRW1pQGBcVSh5fBVRTU0oZEBtBBQ8HEFpbCVhHQRwBBwwQW0QJ$【vsp】测试
+CCTV4欧洲,vsp://GQFKBklfHQEDBw9fTRdFR14DBQUMEF5ADVlCRwIAAgYRW0EIR0FfCwkDDhFbRQhGQ0ACAAIGFFtFCUZDQAIAAgYRW0UMQ0tWQV9RXVJeSAhEQV4DAQAYEFxEF0dDRggEAQISXA$【vsp】测试
+CCTV4美洲,vsp://GQFKBklfHQEDBw9fTRdFR14DBQUMEF5ADVlCRwIAAgYRW0EIR0FfCwkDDhFbRQhGQ0ACAAIGFFtFCUZDQAIAAgYRW0UMQ0pWQV9RXVJeSAhEQV4DAQAYEFxEF0dDRggEAQISXA$【vsp】测试
+webview,#genre#
+三沙卫视,webview://https://www.hnntv.cn/live.html?playType=livePlay&channelId=5&referPage=home$【web】测试
+海南卫视,webview://https://www.hnntv.cn/live.html?playType=livePlay&channelId=13&referPage=home$【web】测试
+海南自贸,webview://https://www.hnntv.cn/live.html?playType=livePlay&channelId=1&referPage=home$【web】测试
+海南新闻,webview://https://www.hnntv.cn/live.html?playType=livePlay&channelId=3&referPage=home$【web】测试
+海南文旅,webview://https://www.hnntv.cn/live.html?playType=livePlay&channelId=6&referPage=home$【web】测试
+海南社会与法,webview://https://www.hnntv.cn/live.html?playType=livePlay&channelId=4&referPage=home$【web】测试
+video,#genre#
+广东卫视,video://https://www.gdtv.cn/tvChannelDetail/43$【video】测试
+广东珠江,video://https://www.gdtv.cn/tvChannelDetail/44$【video】测试
+广东新闻,video://https://www.gdtv.cn/tvChannelDetail/45$【video】测试
+广东体育,video://https://www.gdtv.cn/tvChannelDetail/47$【video】测试
+广东民生,video://https://www.gdtv.cn/tvChannelDetail/48$【video】测试
+广东影视,video://https://www.gdtv.cn/tvChannelDetail/53$【video】测试
+广东少儿,video://https://www.gdtv.cn/tvChannelDetail/54$【video】测试
+大湾区卫视,video://https://www.gdtv.cn/tvChannelDetail/46$【video】测试
+CDTV1,video://https://web.cdmp.candocloud.cn/wap/show/4845-563.html$【video】测试
+CDTV2,video://https://web.cdmp.candocloud.cn/wap/show/4845-562.html$【video】测试
+CDTV3,video://https://web.cdmp.candocloud.cn/wap/show/4845-561.html$【video】测试
+CDTV4,video://https://web.cdmp.candocloud.cn/wap/show/4845-560.html$【video】测试
+CDTV5,video://https://web.cdmp.candocloud.cn/wap/show/4845-559.html$【video】测试
+CDTV6,video://https://web.cdmp.candocloud.cn/wap/show/4845-558.html$【video】测试
+tvbus,#genre#
+彩虹電影,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPvDaarPK5xJk
+彩虹E台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQNJfAVqD6MtN
+彩虹K頻道,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQEJ9A9o5reZH
+極限电影台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPw2Hv69an6rm
+驚豔台HD,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPk9TAsfPNLTa
+樂活頻道,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQAcsf1qT8BmM
+潘朵啦粉紅台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQ7JnTibv9fVG
+潘朵啦玩美台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQ5oZ5vd2aPkB
+松視1台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPqnV2yFG7mfC
+松視2台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPwzefDwJjg85
+松視3台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQHPrsAPgpvWS
+松視4台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7ynmu7V3jfBv4
+香蕉台HD,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPzJFoNF8hwGc
+鳳凰香港台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNCg2q8wcvYRc
+鳳凰中文台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eN4VetB2a9Fn9
+鳳凰資訊台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNXTzjNEs85Gw
+
+
+
+
