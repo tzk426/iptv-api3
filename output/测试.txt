@@ -1,24 +1,3 @@
-webview,#genre#
-CCTV-1 综合,webview://https://tv.cctv.com/live/cctv1/
-CCTV-2 财经,webview://https://tv.cctv.com/live/cctv2/
-CCTV-3 综艺,webview://https://tv.cctv.com/live/cctv3/
-CCTV-4 中文国际,webview://https://tv.cctv.com/live/cctv4/
-CCTV-5 体育,webview://https://tv.cctv.com/live/cctv5/
-CCTV-5+ 体育赛事,webview://https://tv.cctv.com/live/cctv5plus/
-CCTV-6 电影,webview://https://tv.cctv.com/live/cctv6/
-CCTV-7 国防军事,webview://https://tv.cctv.com/live/cctv7/
-CCTV-8 电视剧,webview://https://tv.cctv.com/live/cctv8/
-CCTV-9 纪录,webview://https://tv.cctv.com/live/cctvjilu/
-CCTV-10 科教,webview://https://tv.cctv.com/live/cctv10/
-CCTV-11 戏曲,webview://https://tv.cctv.com/live/cctv11/
-CCTV-12 社会与法,webview://https://tv.cctv.com/live/cctv12/
-CCTV-13 新闻,webview://https://tv.cctv.com/live/cctv13/
-CCTV-14 少儿,webview://https://tv.cctv.com/live/cctvchild/
-CCTV-15 音乐,webview://https://tv.cctv.com/live/cctv15/
-CCTV-16 奥林匹克,webview://https://tv.cctv.com/live/cctv16/
-CCTV-17 农业农村,webview://https://tv.cctv.com/live/cctv17/
-CCTV-4 欧洲,webview://https://tv.cctv.com/live/cctveurope/
-CCTV-4 美洲,webview://https://tv.cctv.com/live/cctvamerica/
 
 sop,#genre#
 鳳凰中文臺,sop://br4.gmtv.net:80/20108
