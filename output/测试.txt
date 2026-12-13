@@ -81,23 +81,49 @@ CDTV4,video://https://web.cdmp.candocloud.cn/wap/show/4845-560.html$【video】�
 CDTV5,video://https://web.cdmp.candocloud.cn/wap/show/4845-559.html$【video】测试
 CDTV6,video://https://web.cdmp.candocloud.cn/wap/show/4845-558.html$【video】测试
 tvbus,#genre#
-彩虹電影,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPvDaarPK5xJk
-彩虹E台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQNJfAVqD6MtN
-彩虹K頻道,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQEJ9A9o5reZH
-極限电影台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPw2Hv69an6rm
-驚豔台HD,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPk9TAsfPNLTa
-樂活頻道,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQAcsf1qT8BmM
-潘朵啦粉紅台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQ7JnTibv9fVG
-潘朵啦玩美台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQ5oZ5vd2aPkB
-松視1台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPqnV2yFG7mfC
-松視2台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPwzefDwJjg85
-松視3台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQHPrsAPgpvWS
-松視4台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7ynmu7V3jfBv4
-香蕉台HD,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPzJFoNF8hwGc
-鳳凰香港台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNCg2q8wcvYRc
-鳳凰中文台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eN4VetB2a9Fn9
-鳳凰資訊台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNXTzjNEs85Gw
-
-
+鳳凰中文臺 线路1,tvbus://34NJbPbyiPrieGv5n2uk5xxUee1zvJk33zL8cv3wYSPCACvjDV
+鳳凰中文臺 线路2,tvbus://33HmGDL59yS6NRTT33YidfqdaD39hrVscfRefS8nprkjHGBXUj
+鳳凰衛視臺 线路1,tvbus://42owYMDriGusX3GHSAx44AHSLpoJruBrAY4EsFTXFCSj95sJc4
+鳳凰衛視臺 线路2,tvbus://3jMut1Ty9zJNvuXJgBxGdYePNi5m2sXirWsQXVdKe9DPaMyJk7
+鳳凰資訊臺 线路1,tvbus://3HYenPV7DppCim4V3PtcAYDagKMoYEbKpfxH6PhWKRH1hE1ciL
+鳳凰資訊臺 线路2,tvbus://3LYEmrEM6Lov8URNFzUDsTmsBqCt97dvbSeHeured8o7fWGPHA
+鳳凰香港 线路1,tvbus://3RCjiiDf2qNvPbTbfpYDbUhvfWbXeM7QoS2n4EsJSgyrcFtDFb
+鳳凰香港 线路2,tvbus://4G572Y18Q6xUpyfrxsmPDu9KBvJGCYN1FUKudM7RdcyVDgBEjN
+VBS新聞 线路1,tvbus://3JBS9GWZf7SyGmDMyLCg6dfWAYqHv7NhvRbU8jxeK8yJDbWRLU
+TVBS新聞 线路2,tvbus://3MarBaGc2dhMox6ef4x3JYerKT1Y4QSHqijnjP3WVRZcinJaTH
+TVB無線新聞臺 1 线路1,tvbus://33e4zWTR87ofqCnBSshXhsZfA6QgKqdphymYiy2WBrYtiYnaZL
+TVB無線新聞臺 1 线路2,tvbus://3XG5Xd3x5F57gWXBvjouSDLXRKBUTs7YWdFgB3md1nRwimnJMX
+三立新聞臺 线路1,tvbus://4XZxUJRqSBJZaZsaDZeU2YRuqWceUPwhskK5phDJ3hJTawQQxQ
+三立新聞臺 线路2,tvbus://3jird13nN8EBsMbx4ePsyVVkaF7XWNsDvWtWqu8kqT7CfntbW9
+中天新聞臺 线路1,tvbus://3RcZV4r3kAXrgcmCoX9m6tRWntH1mNQNTEyBaGqZgb6fgspYNY
+中天新聞臺 线路2,tvbus://3Thpdpan9KMdC9xZMTvtrQvqYtMv9iAq4xmVyDhR7ndPEF7HyH
+中視新聞 线路1,tvbus://4EzMFcBmLak9KKGRczTCZRQz1XVe3kvr2tVPc7EPMARZ9o8sQa
+中視新聞 线路2,tvbus://41e48UaPGcfMJCPXqNXE4M6TP8n4cbW8dJFW6wqtLWML9bbu4y
+台視新聞HD 线路1,tvbus://3dos3vP17iX5htXooky7kutxugoEVLFVDBpc4AePDHqsVpc4Y2
+台視新聞HD 线路2,tvbus://4n5NAcwogDjv6Ewbar1cfUGQbFVj8kUL84GpjRPR9zR4fVhLUC
+國興衛視 1 线路1,tvbus://4RSjCtZLg935AZ6Kd7dojZjEaDBCp624nvkPYkYZAmZCiBguFr
+國興衛視 1 线路2,tvbus://3DZ3pdr4ygvi7xexM1uS6q9zCXiibFrRoNPsBbQPPyaSaFNNXr
+壹電視新聞 1 线路1,tvbus://3SCs1FPzDCKZk68WBtCAjLfQNbUXrgbgR12Uj7VmW6j5BNCWSt
+壹電視新聞 1 线路2,tvbus://4JsrcmNHFQwXUDhqnBLhPhjmPmtumEqTHZbggRTdQRx915cHPP
+寰宇新聞臺 1 线路1,tvbus://3fGjpMKWWmqU78GmPRPwLeXab48ukF6zVcPM9NwWLYeSA1tUT3
+寰宇新聞臺 1 线路2,tvbus://3MTbYvpQ5o5Vy88CVgPvJhqZXS5rnUNAsSczaspvKPHXeyTuyx
+年代新聞臺 1 线路1,tvbus://3p1WWUHeYUu9YExH1PxhTF6PcwAUJSjcPkywuumd91Lqjr2Lu6
+年代新聞臺 1 线路2,tvbus://4TwPxsaiuMfpjsFRoZ9dvzMj6jP55vt3uvzGU6MPiBSvCewXRg
+新加坡亞洲新聞 1 线路1,tvbus://4fww1jrg917mdUsgzaTBiJaoFtebP96o3D4r3muG3HangLtytP
+新加坡亞洲新聞 1 线路2,tvbus://31g11yinLRuXe2tbDy19vof3CMuHWWB6kXiVKKQaHVQLFCC8DL
+東森新聞 线路1,tvbus://3wioSNaw1RUPjCXj8QJma58W1Lfe9ZdvDgskyxwRdsqPrcsiUy
+東森新聞 线路2,tvbus://3LHGqpqjpiSbai3Jw5hWfk8CFjHQsXf4owoPKrKegpZhJ9XHpy
+東森財經 线路1,tvbus://4JBS5PfXgb8immTYfBq7vEJ1nTKyndKALMHuACTZmJzueb4gVx
+東森財經 线路2,tvbus://4dTs3y6EVxqwTqEcJUmSvp2MrLhCH6GrPf6yzLayAH3KCJpBg6
+民視新聞 线路1,tvbus://2xAqp1EwvV13m9mAK8NaSctAv1oGddKhzYS4WJntKkJgDJZTEE
+民視新聞 线路2,tvbus://3jj3ZKQPRaMhoDmecJeeofEZHXt4sQxYRAHqmAfetE7t8WJrcq
+視納華仁紀實頻道 线路1,tvbus://4d2tULY2Gk28a5uqbWvkP8SBVgrYr85FTY2fgYLvNJVrsmHvyL
+視納華仁紀實頻道 线路2,tvbus://3BANGHiWx54KakfsPCRSwsYQepgmo2DykCgRbKwT4yfb6QhBKG
+達文西 线路1,tvbus://42Myo5w7kuJnFqhC3oCP1vy8KxhbdiXhHt1UstqEzxEYtvFx3j
+達文西 线路2,tvbus://3gieXpUCvuQtUXx2Vt7EHV9K2TBCLq3nD55voT1dLr7uJAAE8V
+鏡新聞 线路1,tvbus://4hunAEFRkyPgyiVodJvMYEdVqUwSU1cgz7t4ups2VbHxkmdeqt
+鏡新聞 线路2,tvbus://3QkeT2sZMdVc1iAoQP2quyqkCv9vrqh5D4GsbSVTnUcE8AbNdi
+非凡新聞 线路1,tvbus://3Sz3fWA5vKf9GqCvZECknqBimVpBu7rxoxjpAWXEA6gyRrYdX5
+非凡新聞 线路2,tvbus://2ySACEuk6FY4521L3KyGJbLP8B3Cuz47LwdxEXdReGMugGa4JR
 
 
