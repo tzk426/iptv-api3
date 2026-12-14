@@ -1,3 +1,19 @@
+c38,#genre#
+彩虹E台 HD,c38://2102
+彩虹电影 HD,c38://2101
+Happy HD,c38://2037
+K频道 HD,c38://2115
+Sonsee 1松视 HD,c38://2108
+Sonsee 2松视 HD,c38://2109
+Sonsee 3松视 HD,c38://2110
+Sonsee 4松视 HD,c38://2111
+潘多拉玩美 HD,c38://2005
+潘多拉粉红 HD,c38://2006
+JStar 极限电影 HD,c38://2012
+香蕉台HD,c38://2034
+惊艳成人电影台HD,c38://2035
+HOT HD,c38://2014
+Hi Play,c38://2036
 
 sop,#genre#
 鳳凰中文臺,sop://br4.gmtv.net:80/20108
