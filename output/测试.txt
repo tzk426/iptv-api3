@@ -1,4 +1,4 @@
-ku9,#genre#
+小苹果ku9,#genre#
 CCTV-1 HD,http://KDB/ku9/py/xpg.py?id=353
 CCTV-2 HD,http://KDB/ku9/py/xpg.py?id=354
 CCTV-3 HD,http://KDB/ku9/py/xpg.py?id=355
