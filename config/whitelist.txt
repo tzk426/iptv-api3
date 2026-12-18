@@ -3,6 +3,35 @@
 # This is the whitelist for the interface. Interfaces in the whitelist will not participate in speed testing and will always be retained at the front of the results.
 # Filling in the channel name will directly retain the record to the final result, such as: CCTV-1,url, only fill in the interface address will be effective for all channels, multiple records newline input.
 
+龙华戏剧,http://62.210.89.250:24696/?id=4618c3ef8187000c
+龙华电影,http://62.210.89.250:24696/?id=a7126372a893a9fc
+龙华偶像,http://62.210.89.250:24696/?id=c704d05c7abe35c0
+龙华日韩,http://62.210.89.250:24696/?id=e473409759e3faff
+龙华经典,http://62.210.89.250:24696/?id=f3f86d3cb80bf57c
+龙华卡通,http://62.210.89.250:24696/?id=c440486105dc4688
+凤凰中文,http://62.210.89.250:24696/?id=cead6f570d25591d
+凤凰香港,http://62.210.89.250:24696/?id=131e893616fa0599
+凤凰资讯,http://62.210.89.250:24696/?id=5e23ee6d9466c567
+镜新闻,http://62.210.89.250:24696/?id=5c6c56a077c1355e
+中天新闻,http://62.210.89.250:24696/?id=c7b8833d04988548
+中天新闻,http://62.210.89.250:24696/?id=0d6cf03d7f9c9ed2
+非凡新闻,http://62.210.89.250:24696/?id=7ba8b6f02b3e7d22
+東森新闻,http://62.210.89.250:24696/?id=85665b9ee89a0e8e
+民視新闻,http://62.210.89.250:24696/?id=c132977a39ad2c2d
+年代新闻,http://62.210.89.250:24696/?id=44968ae9b331951e
+三立新闻,http://62.210.89.250:24696/?id=7d76d7eae96e92c3
+三立 iNEWS,http://62.210.89.250:24696/?id=d7afaa3b0fc441d4
+壹电视新闻,http://62.210.89.250:24696/?id=cd2a744f6df7d4c9
+华视新闻,http://62.210.89.250:24696/?id=93d0f426b3eccf60
+中视新闻,http://62.210.89.250:24696/?id=349777d8784bf9ea
+中天亚洲,http://62.210.89.250:24696/?id=5010b88f78cd0466
+東森财经,http://62.210.89.250:24696/?id=640ea1a3f220a13d
+寰宇财经,http://62.210.89.250:24696/?id=d2a0fa79bfd1e59a
+寰宇新闻,http://62.210.89.250:24696/?id=0a3e3813978edded
+彭博财经,http://62.210.89.250:24696/?id=e37a2c7f0c745f3f
+寰宇新闻台湾,http://62.210.89.250:24696/?id=06eb11611772a91c
+
+
 北京生活,http://123.115.202.110:5001/proxy/beijing-tv-sh.m3u8
 北京体育休闲,http://123.115.202.110:5001/proxy/beijing-tv-ty.m3u8
 北京影视,http://123.115.202.110:5001/proxy/beijing-tv-ys.m3u8
