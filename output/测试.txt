@@ -1,3 +1,14 @@
+ku9,#genre#
+CCTV-1 HD,http://KDB/ku9/py/xpg.py?id=353
+CCTV-2 HD,http://KDB/ku9/py/xpg.py?id=354
+CCTV-3 HD,http://KDB/ku9/py/xpg.py?id=355
+CCTV-4 HD,http://KDB/ku9/py/xpg.py?id=356
+CCTV-5 HD,http://KDB/ku9/py/xpg.py?id=357
+CCTV-6 HD,http://KDB/ku9/py/xpg.py?id=358
+CCTV-7 HD,http://KDB/ku9/py/xpg.py?id=359
+CCTV-8 HD,http://KDB/ku9/py/xpg.py?id=360
+CCTV-9 HD,http://KDB/ku9/py/xpg.py?id=361
+CCTV-10 HD,http://KDB/ku9/py/xpg.py?id=362
 
 焦点台湾p3p,#genre#
 民视,p3p://focus169.org:35351/68b5a73f0009ac27df868dcb49b5183b
