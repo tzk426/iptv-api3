@@ -612,7 +612,9 @@ CHC家庭影院,http://192.168.50.97:1234/644368373
 西丰综合,rtmp://xftvzb.lnyun.com.cn/xfrm1/tvzb1?auth_key=1864483200-0-0-8c012e7ee447410022f7504fc3269132
 调兵山综合,rtmp://dbstvzb.lnyun.com.cn/dbsrm2/tvzb2?auth_key=1864483200-0-0-09a4e8c68d566596f959644e3023729d
 宽甸综合,rtmp://kdtvzb.lnyun.com.cn/kdrm1/tvzb1?auth_key=1864483200-0-0-104f509a45b2c796de3736323aaca0f7
-
+大连新闻综合,https://livepull.dlrm.cn/dlrm/2e80d3a1-b700-48de-8186-5f704308709f.m3u8?txSecret=6db10a77ffda5dbae83ebf37b3003ebf284c46b363b252303415bf14889c51a4&txTime=9037CE96
+大连生活,https://livepull.dlrm.cn/dlrm/e647ce9f-cb70-4ae4-ac95-40ed9bb27999.m3u8?txSecret=c5ec40a54518cbe9568bd5b8aa463134a5fc468ff6a5bbf28750a1f6ec6632ae&txTime=9037CE98
+大连文体,https://livepull.dlrm.cn/dlrm/e5042d6b-0c81-4a88-8641-209adcdf0157.m3u8?txSecret=df98f26d6f9a43d432787494ef9b78e13b198043a91a7fdbf147a895734029c2&txTime=9037CE96
 🎵音乐频道,#genre#
 音乐小石榴,http://hy.tzk.cc.cd/?id=17091681
 音乐小石榴,http://tv.zimtv.cn/tv/player/api/huya.php?id=17091681
@@ -1077,6 +1079,7 @@ CETN-4,http://fb4wd00001.f3322.net:1111/rtp/232.0.0.46:1234
 电影蜘蛛侠,http://hy.tzk.cc.cd/?id=21059599
 电影猫和老鼠,http://hy.tzk.cc.cd/?id=11352879
 电影猫和老鼠动漫,http://hy.tzk.cc.cd/?id=11352879
+
 
 
 
