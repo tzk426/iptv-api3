@@ -398,41 +398,16 @@ CCTV-8K,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 
 
 
-风云剧场,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2025637101_dlna.m3u8
-第一剧场,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026874201_dlna.m3u8
-怀旧剧场,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026874301_dlna.m3u8
-世界地理,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026874401_dlna.m3u8
-风云音乐,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026874501_dlna.m3u8
-兵器科技,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026874601_dlna.m3u8
-风云足球,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026966201_dlna.m3u8
-高尔夫网球,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026874701_dlna.m3u8
-女性时尚,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026874801_dlna.m3u8
-央视文化精品,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026874901_dlna.m3u8
-央视台球,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026875001_dlna.m3u8
-电视指南,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2026875101_dlna.m3u8
-卫生健康,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2025637001_dlna.m3u8
 
 
 
 🥝卫视频道,#genre#
-北京卫视4K,http://nn.7x9d.cn/91tv1.php?e=bjws4k
-四川卫视4K,http://nn.7x9d.cn/91tv1.php?e=scws4k
-山东卫视4K,http://nn.7x9d.cn/91tv1.php?e=sdws4k
-广东卫视4K,http://nn.7x9d.cn/91tv1.php?e=gdws4k
-深圳卫视4K,http://nn.7x9d.cn/91tv1.php?e=szws4k
-湖南卫视4K,http://nn.7x9d.cn/91tv1.php?e=hnws4k
-浙江卫视4K,http://nn.7x9d.cn/91tv1.php?e=zjws4k
-东方卫视4K,http://nn.7x9d.cn/91tv1.php?e=dfws4k
+
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视4K,http://cdn6.bkpcp.top/tl/tuiliu.php?id=hunws
-湖南卫视4K,http://106.53.99.30/tv/api.php?id=hnws4k
-东南卫视4K,http://106.53.99.30/tv/api.php?id=dfws4k
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视4K,https://bd-xwl.cztv.com/live/channel4k2160p.m3u8
-浙江卫视4K,http://m.061899.xyz/mg/zjws
-广东卫视4K,http://38.75.136.137:98/gslb/dsdqpub/gdtvs3.m3u8?auth=testpub
-深圳卫视4K,http://nn.7x9d.cn/深圳最新.php?id=szws4k
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 南国都市4K,http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8
@@ -549,14 +524,7 @@ CCTV-8K,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
-三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
-中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
-东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
-中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
-华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
-民视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
-TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
-LIVE三立,https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
+
 凤凰中文,http://173.208.234.146/live/fhzw.m3u8
 凤凰资讯,http://173.208.234.146/live/fhzx.m3u8
 凤凰香港,http://173.208.234.146/live/fhxg.m3u8
@@ -712,34 +680,13 @@ CHC影迷电影,http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
 华数轮播03,http://183.237.95.108:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=0&authid=0
 华数轮播04,http://183.237.95.108:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=0&authid=0
 
-1905电影网,http://xxwx.yoesun.com/xxw/1905电影网.php?id=1905
-1905电影网,http://8.138.7.223/tv/1905.php?id=LIVEOYY31H24H48NE
-西藏影视,http://xxwx.yoesun.com/xxw/西藏网.php?id=ys
-凤凰电影,http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8
-凤凰电影,http://39.107.120.164:8080/live/diyp_fhdy.m3u8
-
 📡其他城市,#genre#
 
 
-北京新闻,http://m.061899.xyz/mg/bjxw
-北京财经,http://m.061899.xyz/mg/bjcj
-北京文艺,http://m.061899.xyz/mg/bjwy
-北京生活,http://m.061899.xyz/mg/bjsh
-北京少儿,http://m.061899.xyz/mg/bjkk
-北京影视,http://m.061899.xyz/mg/bjys
-北京纪实科教,http://m.061899.xyz/mg/bjjs
-东方影视,http://m.061899.xyz/mg/shys
-东方纪实,http://m.061899.xyz/mg/xjs
-环球旅游,http://m.061899.xyz/mg/hslb
-金色剧场,http://m.061899.xyz/mg/jsjc
-乡村振兴,http://m.061899.xyz/mg/xczx
-咪咕体育,http://m.061899.xyz/mg/mgty
 新纪实,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 爱上海,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-第一财经,http://bp-livetytv.bestv.cn/ch/bestvdycj.m3u8
-上海新闻综合,http://bp-livetytv.bestv.cn/ch/bestvxwzh.m3u8
-上海都市,http://bp-livetytv.bestv.cn/ch/bestvdspd.m3u8
-茶,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/CPDMPP360.m3u8
+
+
 黑龙江影视,http://tl.fzcydn.vip:49135/udp/229.58.190.14:5000
 黑龙江新闻法治,http://tl.fzcydn.vip:49135/udp/229.58.190.16:5000
 黑龙江新闻法治,http://tl.fzcydn.vip:49135/udp/229.58.190.122:5000
